@@ -1,0 +1,49 @@
+# EduCore SMS — Full Stack Student Management System
+
+A complete, responsive Student Management System built with **HTML, CSS, JavaScript, PHP, and MySQL**. It features session-based authentication, role-based access control (**Admin** / **User**), full CRUD operations, live search, pagination, and a statistics dashboard.
+
+---
+
+## Features
+
+- **Authentication & Authorization**
+  - User registration, login, and logout using PHP sessions and `password_hash()` / `password_verify()`
+  - Role-Based Access Control (RBAC):
+    - **Admin:** Full access (View, Add, Edit, Delete student records)
+    - **User:** Read-only access (View, Search, Paginate student records; write actions blocked on both UI and API)
+- **Dashboard**
+  - Statistics cards (Total Students, Active Enrollments, Graduated, Programs/Courses)
+  - Recent registrations widget
+  - Global live search bar with debouncing
+- **Student Management**
+  - Add, Edit, View Details, and Delete student records
+  - Server-side pagination
+  - Client-side and server-side form validation
+- **UI/UX**
+  - Responsive layout with collapsible sidebar for mobile screens
+  - Global loading spinner and toast notifications
+  - XSS protection via HTML escaping
+
+---
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript (Fetch API)
+- **Backend:** PHP 8+ (PDO with prepared statements)
+- **Database:** MySQL / MariaDB
+- **Server:** Apache (XAMPP / WAMP / Laragon)
+
+---
+
+## Project Structure
+
+```text
+student-management/
+├── database.sql      # Database schema and seed data
+├── config.php        # PDO database connection and auth/response helpers
+├── api.php           # RESTful JSON API endpoint (Auth, Stats, CRUD, Pagination)
+├── index.html        # Login & Registration page
+├── dashboard.html    # Main dashboard and student records view
+├── style.css         # Responsive stylesheet
+├── app.js            # Frontend logic, API calls, modals, search & pagination
+└── README.md         # Project documentation
